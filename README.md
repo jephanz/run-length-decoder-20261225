@@ -1,8 +1,8 @@
 # Fastest Run-Length Decoder in Python 3.13
 
-![make.fun bounty](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/jephanz/run-length-decoder-20261225/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/jephanz/run-length-decoder-20261225/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/jephanz/run-length-decoder-20261225/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/jephanz/run-length-decoder-20261225/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
 
 Decodes one run-length encoded line (`a3b2c1` becomes `aaabbc`) as fast
 as possible in pure Python: C-level `bytes.translate`/`split`/`int`
